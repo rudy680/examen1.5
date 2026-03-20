@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    height: 100vh;
+}
+
+body,main,.fondo{
+    height: 100%;
+}
+.fondo{
+    background: url(../imagenes/cafee.jpg);
+    background-size: 100% 100%;
+    padding: 20px;
+}
+.madre{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+samp{ /* lo ocupe asi pa centrar solo esa parte */
+    display: flex;
+    justify-content: center;
+}
+.primera{
+    color: white;
+    font-size: 40px; /*esto es lo grande de la letra*/
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.segunda{
+    color: rgb(177, 166, 166);
+    font-size: 20px;
+}
+#boton{
+    background-color: rgb(114, 50, 5);
+    padding: 10px;
+    border: none;
+}
+button{
+    background-color: gray;
+    padding: 10px;
+    border: none;
+}
+.botones{
+    display: flex;
+    gap: 50px;
+}
